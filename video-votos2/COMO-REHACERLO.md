@@ -35,7 +35,7 @@ python3 scripts/mix.py
 
 # 4. Comprobaciones
 npx hyperframes check
-npx hyperframes snapshot --at 0.5,3.2,7.2,11.5,15.3,20.3,23.6,28.6,32.6,36.9,40.8,44.0,45.9
+npx hyperframes snapshot --at 0.5,3.2,7.2,11.6,15.3,20.3,25.2,28.6,32.6,36.9,41.0,44.0,47.3
 
 # 5. Render
 npx hyperframes render -q delivery -o entregas/video-FINAL.mp4

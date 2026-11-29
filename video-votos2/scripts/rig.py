@@ -29,6 +29,7 @@ PAL = {
     "araceli": dict(skin="#f5d0b5", hair="#fcd34d", shirt="#ec4899", sleeve="#ec4899", pants="#1f2937"),
     "lucia":   dict(skin="#f2c9a5", hair="#3b2416", shirt="#0891b2", sleeve="#0891b2", pants="#1f2937"),
     "isabel":  dict(skin="#efc29b", hair="#a16207", shirt="#65a30d", sleeve="#65a30d", pants="#78350f"),
+    "estela2": dict(skin="#f2c9a5", hair="#7f1d1d", shirt="#ca8a04", sleeve="#ca8a04", pants="#111827"),
     "estela":  dict(skin="#f2c9a5", hair="#7f1d1d", shirt="#ca8a04", sleeve="#ca8a04", pants="#111827"),
     "vicente": dict(skin="#efc29b", hair="#e5e7eb", shirt="#c8102e", sleeve="#c8102e", pants="#1e293b"),
     "goya":    dict(skin="#f1c7a6", hair="#9ca3af", shirt="#7c3aed", sleeve="#7c3aed", pants="#334155"),
@@ -45,7 +46,7 @@ PAL = {
     "belen":   dict(skin="#f2c9a5", hair="#5b3a1f", shirt="#db2777", sleeve="#db2777", pants="#1f2937"),
 }
 # estilo de pelo de cada personaje nuevo (reutiliza los dibujos que ya existen)
-HAIR_STYLE = {"judith": "vecina2", "fermin": "emilio", "araceli": "mauri", "lucia": "vecina2", "isabel": "vecina2", "estela": "vecina2", "vicente": "recio", "goya": "vecina2", "javier": "juan", "atm": "emilio", "atm2": "juan", "maite": "vecina2", "amador": "emilio", "sergio": "mauri", "berta": "mauri", "paloma": "vecina2", "pastor": "juan", "belen": "vecina2", "ini": "recio", "esp": "juan", "jar": "emilio", "fernando": "juan", "bea": "mauri", "g1": "emilio", "g2": "vecina2", "g3": "juan"}
+HAIR_STYLE = {"estela2": "vecina2", "judith": "vecina2", "fermin": "emilio", "araceli": "mauri", "lucia": "vecina2", "isabel": "vecina2", "estela": "vecina2", "vicente": "recio", "goya": "vecina2", "javier": "juan", "atm": "emilio", "atm2": "juan", "maite": "vecina2", "amador": "emilio", "sergio": "mauri", "berta": "mauri", "paloma": "vecina2", "pastor": "juan", "belen": "vecina2", "ini": "recio", "esp": "juan", "jar": "emilio", "fernando": "juan", "bea": "mauri", "g1": "emilio", "g2": "vecina2", "g3": "juan"}
 
 
 def _hair(kind, c):
@@ -89,7 +90,7 @@ def _torso_details(kind):
                        [(88, 178, "#f472b6"), (104, 190, "#facc15"), (120, 194, "#f472b6"), (136, 190, "#facc15"), (152, 178, "#f472b6")])
     if kind == "lucia":
         return '<path d="M96 170 L120 194 L144 170" stroke="#cffafe" stroke-width="6" fill="none"/>'
-    if kind == "estela":  # vestido de lentejuelas y boa de plumas
+    if kind in ("estela", "estela2"):  # vestido de lentejuelas y boa de plumas
         dots = "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="#fef08a"/>' for x, y in [(92, 220), (120, 240), (148, 220), (100, 270), (140, 270), (120, 296)])
         boa = "".join(f'<circle cx="{x}" cy="{y}" r="13" fill="#f472b6"/>' for x, y in [(80, 176), (98, 186), (118, 190), (138, 188), (158, 180), (76, 200), (164, 204)])
         return dots + boa
@@ -158,6 +159,12 @@ def _torso_details(kind):
 
 def _head_extra(kind):
     out = ""
+    if kind == "estela2":  # gafas de sol de diva, sobre los ojos
+        out += ('<rect x="82" y="92" width="36" height="28" rx="10" fill="#0b0b10"/>'
+                '<rect x="122" y="92" width="36" height="28" rx="10" fill="#0b0b10"/>'
+                '<path d="M118 100 L122 100" stroke="#0b0b10" stroke-width="5"/>'
+                '<path d="M82 100 L66 96 M158 100 L174 96" stroke="#0b0b10" stroke-width="5" stroke-linecap="round"/>'
+                '<path d="M88 98 L100 98" stroke="#ffffff" stroke-width="3" opacity="0.5"/>')
     if kind == "isabel":  # corona de flores
         out += "".join(f'<circle cx="{x}" cy="{y}" r="11" fill="{c}"/>' for x, y, c in
                        [(74, 66, "#f472b6"), (96, 52, "#facc15"), (120, 46, "#f472b6"), (144, 52, "#facc15"), (166, 66, "#f472b6")])
