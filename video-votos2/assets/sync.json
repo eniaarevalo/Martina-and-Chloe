@@ -42,256 +42,261 @@
  {
   "palabra": "Berta:",
   "vez": 1,
-  "empieza": 7.88
+  "empieza": 7.86
  },
  {
   "palabra": "PP.",
   "vez": 1,
-  "empieza": 8.38
+  "empieza": 8.36
  },
  {
-  "palabra": "cena",
+  "palabra": "tranquilidad:",
   "vez": 1,
-  "empieza": 9.68
+  "empieza": 9.42
  },
  {
-  "palabra": "tensa.",
+  "palabra": "pacto",
   "vez": 1,
-  "empieza": 11.3
+  "empieza": 11.28
  },
  {
-  "palabra": "tensa. (final)",
+  "palabra": "seguro. (final)",
   "vez": 1,
-  "empieza": 11.94
+  "empieza": 12.3
  },
  {
   "palabra": "Maite:",
   "vez": 1,
-  "empieza": 12.18
+  "empieza": 12.62
  },
  {
   "palabra": "PP.",
   "vez": 2,
-  "empieza": 12.71
+  "empieza": 13.12
  },
  {
   "palabra": "discutiría",
   "vez": 1,
-  "empieza": 13.566
+  "empieza": 14.006
  },
  {
   "palabra": "Berta",
   "vez": 2,
-  "empieza": 14.05
+  "empieza": 14.49
  },
  {
   "palabra": "llegó",
   "vez": 1,
-  "empieza": 14.87
+  "empieza": 15.31
  },
  {
   "palabra": "urna.",
   "vez": 1,
-  "empieza": 15.69
+  "empieza": 16.13
  },
  {
   "palabra": "Enrique",
   "vez": 1,
-  "empieza": 16.46
+  "empieza": 16.9
  },
  {
   "palabra": "PSOE.",
   "vez": 1,
-  "empieza": 17.49
+  "empieza": 17.93
  },
  {
   "palabra": "alcalde…",
   "vez": 1,
-  "empieza": 18.36
+  "empieza": 18.8
  },
  {
   "palabra": "leería",
   "vez": 1,
-  "empieza": 18.96
+  "empieza": 19.4
  },
  {
   "palabra": "reglamento",
   "vez": 1,
-  "empieza": 19.47
+  "empieza": 19.91
  },
  {
   "palabra": "entero.",
   "vez": 1,
-  "empieza": 20.6
+  "empieza": 21.04
  },
  {
   "palabra": "entero. (final)",
   "vez": 1,
-  "empieza": 21.21
+  "empieza": 21.65
  },
  {
   "palabra": "Javi",
   "vez": 1,
-  "empieza": 21.5
+  "empieza": 21.92
  },
  {
-  "palabra": "PSOE…",
+  "palabra": "PSOE.",
   "vez": 2,
-  "empieza": 22.25
+  "empieza": 22.82
  },
  {
-  "palabra": "olvida",
+  "palabra": "primero",
   "vez": 1,
-  "empieza": 23.29
+  "empieza": 23.82
  },
  {
-  "palabra": "votar.",
+  "palabra": "nueve",
   "vez": 1,
-  "empieza": 23.96
+  "empieza": 24.89
  },
  {
-  "palabra": "votar. (final)",
+  "palabra": "punto.",
   "vez": 1,
-  "empieza": 24.48
+  "empieza": 25.31
+ },
+ {
+  "palabra": "punto. (final)",
+  "vez": 1,
+  "empieza": 25.81
  },
  {
   "palabra": "Judith:",
   "vez": 1,
-  "empieza": 24.88
+  "empieza": 26.39
  },
  {
   "palabra": "PSOE.",
   "vez": 3,
-  "empieza": 25.39
+  "empieza": 26.73
  },
  {
   "palabra": "analizaría",
   "vez": 1,
-  "empieza": 26.97
+  "empieza": 28.36
  },
  {
   "palabra": "candidato",
   "vez": 1,
-  "empieza": 27.97
+  "empieza": 29.58
  },
  {
   "palabra": "consulta.",
   "vez": 1,
-  "empieza": 28.83
+  "empieza": 30.32
  },
  {
   "palabra": "consulta. (final)",
   "vez": 1,
-  "empieza": 29.7
+  "empieza": 31.12
  },
  {
   "palabra": "Fermín:",
   "vez": 1,
-  "empieza": 29.96
+  "empieza": 31.43
  },
  {
   "palabra": "PSOE.",
   "vez": 4,
-  "empieza": 30.55
+  "empieza": 31.88
  },
  {
   "palabra": "mitin",
   "vez": 1,
-  "empieza": 31.54
+  "empieza": 32.9
  },
  {
   "palabra": "regalan",
   "vez": 1,
-  "empieza": 31.84
+  "empieza": 33.16
  },
  {
   "palabra": "bocadillo,",
   "vez": 1,
-  "empieza": 32.28
+  "empieza": 33.6
  },
  {
   "palabra": "mejor.",
   "vez": 1,
-  "empieza": 32.95
+  "empieza": 34.27
  },
  {
   "palabra": "mejor. (final)",
   "vez": 1,
-  "empieza": 33.53
+  "empieza": 34.88
  },
  {
   "palabra": "Araceli:",
   "vez": 1,
-  "empieza": 33.8
+  "empieza": 35.16
  },
  {
   "palabra": "Podemos",
   "vez": 1,
-  "empieza": 34.17
+  "empieza": 35.51
  },
  {
   "palabra": "Moderna,",
   "vez": 1,
-  "empieza": 35.54
+  "empieza": 36.9
  },
  {
   "palabra": "libre…",
   "vez": 1,
-  "empieza": 35.95
+  "empieza": 37.31
  },
  {
   "palabra": "dudarlo.",
   "vez": 1,
-  "empieza": 36.75
+  "empieza": 38.11
  },
  {
   "palabra": "dudarlo. (final)",
   "vez": 1,
-  "empieza": 37.5
+  "empieza": 38.86
  },
  {
   "palabra": "Estela",
   "vez": 1,
-  "empieza": 37.78
+  "empieza": 39.16
  },
  {
   "palabra": "ninguno.",
   "vez": 1,
-  "empieza": 38.67
+  "empieza": 40.07
  },
  {
   "palabra": "altura.",
   "vez": 1,
-  "empieza": 40.93
+  "empieza": 42.31
  },
  {
   "palabra": "¿Estás",
   "vez": 1,
-  "empieza": 41.366
+  "empieza": 42.746
  },
  {
   "palabra": "acuerdo?",
   "vez": 1,
-  "empieza": 42.02
+  "empieza": 43.4
  },
  {
   "palabra": "favorito?",
   "vez": 1,
-  "empieza": 43.3
+  "empieza": 44.68
  },
  {
   "palabra": "leo",
   "vez": 1,
-  "empieza": 44.2
+  "empieza": 45.58
  },
  {
   "palabra": "comentarios.",
   "vez": 1,
-  "empieza": 44.48
+  "empieza": 45.84
  },
  {
   "palabra": "comentarios. (final)",
   "vez": 1,
-  "empieza": 45.14
+  "empieza": 46.52
  }
 ]
