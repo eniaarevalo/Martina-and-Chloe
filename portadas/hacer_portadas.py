@@ -38,6 +38,7 @@ PORTADAS = {
     "video-cruces2":    (52.78, ["4 CRUCES QUE", "NUNCA VISTE", "PARTE 2"], "PARTE 2", "#ef4444", "AQUÍ NO HAY QUIEN VIVA × LQSA"),
     "video-vicente":    (4.2,  ["¿Y SI VICENTE", "MAROTO ENTRENARA", "AL ATLÉTICO?"], "AL ATLÉTICO?", "#ef4444", "LA QUE SE AVECINA"),
     "video-estela":     (3.9,  ["¿Y SI ESTELA", "REYNOLDS HUBIERA", "TRIUNFADO?"], "TRIUNFADO?", "#ca8a04", "LA QUE SE AVECINA"),
+    "video-votos":      (35.4, ["¿QUÉ VOTARÍA", "CADA VECINO?"], "CADA VECINO?", "#a855f7", "AQUÍ NO HAY QUIEN VIVA · HUMOR"),
 }
 
 HTML = """<!doctype html><html><head><meta charset="utf-8"><style>
