@@ -119,3 +119,8 @@ video-votos/assets/.premix.wav
 video-votos/assets/.mix-graph.txt
 video-votos/.hyperframes/
 video-votos/node_modules/
+video-votos2/voz-raw.wav
+video-votos2/assets/.premix.wav
+video-votos2/assets/.mix-graph.txt
+video-votos2/.hyperframes/
+video-votos2/node_modules/
