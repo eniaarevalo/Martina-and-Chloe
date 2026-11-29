@@ -39,7 +39,7 @@ PORTADAS = {
     "video-vicente":    (4.2,  ["¿Y SI VICENTE", "MAROTO ENTRENARA", "AL ATLÉTICO?"], "AL ATLÉTICO?", "#ef4444", "LA QUE SE AVECINA"),
     "video-estela":     (3.9,  ["¿Y SI ESTELA", "REYNOLDS HUBIERA", "TRIUNFADO?"], "TRIUNFADO?", "#ca8a04", "LA QUE SE AVECINA"),
     "video-votos":      (35.4, ["¿QUÉ VOTARÍA", "CADA VECINO?"], "CADA VECINO?", "#a855f7", "AQUÍ NO HAY QUIEN VIVA · HUMOR"),
-    "video-votos2":     (11.5, ["¿QUÉ VOTARÍA", "CADA VECINO?"], "CADA VECINO?", "#0ea5e9", "LA QUE SE AVECINA · HUMOR"),
+    "video-votos2":     (39.6, ["¿QUÉ VOTARÍA", "CADA VECINO?"], "CADA VECINO?", "#0ea5e9", "LA QUE SE AVECINA · HUMOR"),
 }
 
 HTML = """<!doctype html><html><head><meta charset="utf-8"><style>
