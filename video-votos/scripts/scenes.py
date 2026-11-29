@@ -309,14 +309,14 @@ def scene_hook():
     add(f'<div id="hum" class="stampbox" style="{css_box(fx + 130, fy + 520, 700, 150, 11)}opacity:0;font-size:76px">OPINIÓN DE HUMOR</div>')
     cam(0, F(0, 0), whoosh=False)
     # primer segundo: la urna cae en el portal y llueven papeletas
-    js('tl.fromTo("#u0", {opacity:1, y:-800}, {y:0, duration:0.4, ease:"power3.in"}, 0);')
+    js('tl.fromTo("#u0", {opacity:1, y:-800}, {opacity:1, y:0, duration:0.4, ease:"power3.in"}, 0);')
     js('tl.to("#u0", {keyframes:[{scaleY:0.88, scaleX:1.06, duration:0.08},{scaleY:1, scaleX:1, duration:0.12}], transformOrigin:"50% 100%"}, 0.4);')
     sfx(0.0, "whoosh", 0.4)
     sfx(0.4, "golpe-climax", 0.5)
     shake(0.4, 20)
     js('tl.fromTo("#bA", {opacity:0, x:-200}, {opacity:1, x:0, duration:0.45, ease:"power3.out"}, 0.1);')
     for k in range(5):
-        js(f'tl.fromTo("#pb{k}x", {{opacity:1, y:-500, rotation:{(-1) ** k * 30}}}, {{y:{fl - 380 - (fy + 170 + (k // 3) * 90)}, rotation:0, duration:0.5, ease:"power2.in"}}, {0.55 + k * 0.12:.2f});')
+        js(f'tl.fromTo("#pb{k}x", {{opacity:1, y:-500, rotation:{(-1) ** k * 30}}}, {{opacity:1, y:{fl - 380 - (fy + 170 + (k // 3) * 90)}, rotation:0, duration:0.5, ease:"power2.in"}}, {0.55 + k * 0.12:.2f});')
         js(f'tl.to("#pb{k}x", {{opacity:0, duration:0.1}}, {1.05 + k * 0.12:.2f});')
     sfx(0.9, "papel", 0.3)
     t_viv, t_opi, t_eh = P("viva"), P("opinion"), P("eh")
