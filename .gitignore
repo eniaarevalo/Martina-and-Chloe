@@ -114,3 +114,8 @@ video-estela/assets/.premix.wav
 video-estela/assets/.mix-graph.txt
 video-estela/.hyperframes/
 video-estela/node_modules/
+video-votos/voz-raw.wav
+video-votos/assets/.premix.wav
+video-votos/assets/.mix-graph.txt
+video-votos/.hyperframes/
+video-votos/node_modules/
